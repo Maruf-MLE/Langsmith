@@ -1,0 +1,41 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables (SENSITIVE!)
+.env
+.env.local
+.env.*
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebooks Checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# LangSmith / LangChain
+*.sqlite
+chroma_db/
+faiss_index/
